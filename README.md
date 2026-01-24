@@ -57,8 +57,8 @@ I work with and explore:
 
 Feel free to explore my repositories or reach out if you'd like to collaborate or discuss ideas.
 
-- GitHub: https://github.com/dizzy-166  
-- *(optional)* Email / Telegram / LinkedIn
+- GitHub: https://github.com/dizzy-166
+- Email: denissheronov123@gmail.com
 
 ---
 
