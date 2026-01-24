@@ -60,8 +60,3 @@ Feel free to explore my repositories or reach out if you'd like to collaborate o
 - GitHub: https://github.com/dizzy-166
 - Email: denissheronov123@gmail.com
 
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dizzy-166&show_icons=true&theme=solarized-dark)
