@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Denis
 
 Welcome to my GitHub profile!  
-I'm a developer who enjoys learning new technologies, building practical projects, and experimenting with different stacks.
 
 ---
 
