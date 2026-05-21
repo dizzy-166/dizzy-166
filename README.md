@@ -1,61 +1,26 @@
-# 👋 Hi, I'm Denis
+## Denis
 
-Welcome to my GitHub profile!  
-
----
-
-## 🛠 Tech Stack & Skills
-
-I work with and explore:
-
-- Kotlin / Android — mobile applications  
-- JavaScript / React — web applications  
-- Python — scripts and small tools  
-- C# — libraries, utilities, and academic projects  
-- HTML / CSS — basic frontend development  
-- Git & GitHub — version control and collaboration
+Building **[hi.](https://github.com/hi-ecosystem)** — a health industry ecosystem.
 
 ---
 
-## 🚀 Highlighted Projects
+### Current work
 
-### 📱 Android & Mobile
-- exam_mobile — Kotlin-based mobile application  
-- DoubleDo_Android — Android version of the DoubleDo project  
-- NotifyME — notification-related Kotlin project  
+**[DoubleDo](https://github.com/hi-ecosystem/DoubleDo)** — habit competition app. Pick a habit, challenge a friend, hold each other accountable. React PWA, installable on iOS and Android.
 
-### 🌐 Web & Frontend
-- DoubleDo_react — React-based web application  
-- Velluto-WEB — HTML frontend for the Velluto project  
-- WEB — simple HTML project  
-
-### 🐍 Python
-- Velluto — Python project (utility / experiment)
-
-### ⚙️ C# Projects
-- FormatText — text formatting utility  
-- PercentageLibrary — C# library for percentage calculations  
-- DLL_WithTeam_DBS, DLL.TimeTracker — DLL-based projects  
-- The-method-of-potentials — academic / algorithmic project  
-
-### 🐾 JavaScript
-- PawPals — app for posting and searching pets by interests  
+**[hi-dashboard](https://github.com/hi-ecosystem/hi-dashboard)** — central launcher for the hi. ecosystem with SSO and an overview dashboard.
 
 ---
 
-## 🎯 What I'm Focused On
+### Stack
 
-- Improving my Android and Kotlin skills  
-- Building real-world projects instead of just demos  
-- Writing cleaner, more structured code  
-- Expanding my experience in both mobile and web development  
+```
+Primary    React · JavaScript · Supabase · Vercel
+Other      Kotlin · Python · C#
+```
 
 ---
 
-## 📫 Contact & Links
+### Contact
 
-Feel free to explore my repositories or reach out if you'd like to collaborate or discuss ideas.
-
-- GitHub: https://github.com/dizzy-166
-- Email: denissheronov123@gmail.com
-
+[denissheronov123@gmail.com](mailto:denissheronov123@gmail.com)
