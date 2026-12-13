@@ -1,5 +1,7 @@
 ## Denis
 
+**PM & Mobile Developer at [Modulika](https://github.com/modulika-it).**
+
 Software developer focused on business automation.
 I build backend services, web applications, desktop kiosks, and Android TV apps.
 
