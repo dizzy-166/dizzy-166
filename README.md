@@ -5,6 +5,9 @@
 <p align="center">
   <a href="https://intellika-it.ru"><img src="./assets/intellika.svg" alt="Software Developer at Intellika — primary role" /></a>
   <a href="https://github.com/modulika-it"><img src="./assets/role.svg" alt="PM &amp; Mobile Developer at Modulika" /></a>
+</p>
+
+<p align="center">
   <a href="https://modulika.ru"><img src="./assets/website.svg" alt="Modulika website" /></a>
   <a href="mailto:denissheronov123@gmail.com"><img src="./assets/email.svg" alt="Email Denis" /></a>
 </p>
