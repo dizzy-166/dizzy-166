@@ -1,6 +1,6 @@
 ## Denis
 
-Software developer focused on hospitality technology and business automation.
+Software developer focused on business automation.
 I build backend services, web applications, desktop kiosks, and Android TV apps.
 
 ### Current work
