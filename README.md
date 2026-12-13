@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Denis — PM &amp; Mobile Developer. Business automation, apps and connected systems." />
+  <img src="./assets/header.svg" width="100%" alt="Denis — Software Developer at Intellika. PM &amp; Mobile Developer at Modulika. Business automation, apps and connected systems." />
 </p>
 
 <p align="center">
+  <a href="https://intellika-it.ru"><img src="./assets/intellika.svg" alt="Software Developer at Intellika — primary role" /></a>
   <a href="https://github.com/modulika-it"><img src="./assets/role.svg" alt="PM &amp; Mobile Developer at Modulika" /></a>
   <a href="https://modulika.ru"><img src="./assets/website.svg" alt="Modulika website" /></a>
   <a href="mailto:denissheronov123@gmail.com"><img src="./assets/email.svg" alt="Email Denis" /></a>
@@ -10,7 +11,10 @@
 
 ### 👋 About me
 
-I'm Denis, **PM & Mobile Developer at [Modulika](https://github.com/modulika-it)**.
+I'm Denis, a **Software Developer at [Intellika](https://intellika-it.ru)** — my primary role.
+
+I also work as **PM & Mobile Developer at [Modulika](https://github.com/modulika-it)**.
+
 My work focuses on business automation: backend services, web applications, desktop kiosks, and Android TV apps.
 
 ### 🛠 What I'm working on
@@ -51,6 +55,7 @@ My work focuses on business automation: backend services, web applications, desk
 ---
 
 <p align="center">
+  <a href="https://intellika-it.ru">Intellika</a> ·
   <a href="https://github.com/modulika-it">Modulika</a> ·
   <a href="https://github.com/hi-ecosystem">hi.</a> ·
   <a href="mailto:denissheronov123@gmail.com">denissheronov123@gmail.com</a>
