@@ -1,29 +1,57 @@
-## Denis
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Denis — PM &amp; Mobile Developer. Business automation, apps and connected systems." />
+</p>
 
-**PM & Mobile Developer at [Modulika](https://github.com/modulika-it).**
+<p align="center">
+  <a href="https://github.com/modulika-it"><img src="./assets/role.svg" alt="PM &amp; Mobile Developer at Modulika" /></a>
+  <a href="https://modulika.ru"><img src="./assets/website.svg" alt="Modulika website" /></a>
+  <a href="mailto:denissheronov123@gmail.com"><img src="./assets/email.svg" alt="Email Denis" /></a>
+</p>
 
-Software developer focused on business automation.
-I build backend services, web applications, desktop kiosks, and Android TV apps.
+### 👋 About me
 
-### Current work
+I'm Denis, **PM & Mobile Developer at [Modulika](https://github.com/modulika-it)**.
+My work focuses on business automation: backend services, web applications, desktop kiosks, and Android TV apps.
 
-- **Hospitality platform** — a modular ecosystem connecting hotel applications, shared access management, and on-premise systems.
-- **Hotel integrations** — .NET APIs connecting applications with Oracle Hospitality Suite8 and Opera.
-- **Self-service kiosks** — hotel booking and check-in flows built with C# and Avalonia.
-- **Hotel TV** — an Android TV launcher and IPTV player built with Kotlin and Jetpack Compose.
-- **Computer vision** — license plate recognition and camera-based visitor analytics.
+### 🛠 What I'm working on
 
-### Stack
+| Area | What I build |
+| :--- | :--- |
+| **Hospitality platform** | A modular ecosystem connecting hotel applications, shared access management, and on-premise systems. |
+| **Hotel integrations** | .NET APIs connecting applications with Oracle Hospitality Suite8 and Opera. |
+| **Self-service kiosks** | Hotel booking and check-in flows built with C# and Avalonia. |
+| **Hotel TV** | An Android TV launcher and IPTV player built with Kotlin and Jetpack Compose. |
+| **Computer vision** | License plate recognition and camera-based visitor analytics. |
 
-- **Backend:** C# · .NET · ASP.NET Core · Node.js
-- **Web:** TypeScript · JavaScript · Vue · React
-- **Desktop & TV:** Avalonia · Kotlin · Jetpack Compose
-- **Data & ML:** Oracle · PostgreSQL · Python · ONNX Runtime
+### ⚡ Languages & tools
 
-### Personal projects
+<p>
+  <img src="./assets/csharp.svg" alt="C#" />
+  <img src="./assets/dotnet.svg" alt=".NET" />
+  <img src="./assets/kotlin.svg" alt="Kotlin" />
+  <img src="./assets/typescript.svg" alt="TypeScript" />
+  <img src="./assets/javascript.svg" alt="JavaScript" />
+  <img src="./assets/python.svg" alt="Python" />
+</p>
 
-[hi.](https://github.com/hi-ecosystem) — personal apps for habits, reading, and everyday routines, including DoubleDo and read.
+| | Technologies |
+| :--- | :--- |
+| **Backend** | ASP.NET Core · Node.js |
+| **Web** | Vue · React |
+| **Desktop & TV** | Avalonia · Kotlin · Jetpack Compose |
+| **Data & ML** | Oracle · PostgreSQL · Python · ONNX Runtime |
 
-### Contact
+### 🌱 Beyond work
 
-[denissheronov123@gmail.com](mailto:denissheronov123@gmail.com)
+**[hi.](https://github.com/hi-ecosystem)** — personal apps for habits, reading, and everyday routines.
+
+- **[DoubleDo](https://github.com/dizzy-166/DoubleDo_react)** — habit challenges with friends.
+- **[read](https://github.com/hi-ecosystem/read)** — book tracking for the hi. ecosystem.
+
+---
+
+<p align="center">
+  <a href="https://github.com/modulika-it">Modulika</a> ·
+  <a href="https://github.com/hi-ecosystem">hi.</a> ·
+  <a href="mailto:denissheronov123@gmail.com">denissheronov123@gmail.com</a>
+</p>

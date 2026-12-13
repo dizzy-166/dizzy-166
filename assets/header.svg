@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Denis — PM &amp; Mobile Developer</title>
+  <desc id="desc">Business automation, mobile applications and connected systems.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10121e"/><stop offset="1" stop-color="#20203d"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#b9a2ff"/><stop offset="1" stop-color="#6fe4d2"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#aaa4ff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect x="56" y="53" width="32" height="4" rx="2" fill="url(#accent)"/>
+  <text x="56" y="118" fill="#f5f3ff" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Denis<tspan fill="#b9a2ff">.</tspan></text>
+  <text x="58" y="164" fill="#d5ccff" font-family="Arial, Helvetica, sans-serif" font-size="25">PM &amp; Mobile Developer</text>
+  <text x="58" y="210" fill="#a8afc4" font-family="Arial, Helvetica, sans-serif" font-size="17">Business automation. Apps. Connected systems.</text>
+  <text x="58" y="269" fill="#6fe4d2" font-family="monospace" font-size="14" letter-spacing="2">DIZZY-166 / MODULIKA</text>
+  <g fill="none" stroke-width="1.5">
+    <path d="M865 116H940V208H1016" stroke="#b9a2ff" stroke-opacity=".55"/>
+    <path d="M865 208H910V116H1016" stroke="#6fe4d2" stroke-opacity=".55"/>
+    <rect x="748" y="78" width="117" height="76" rx="14" fill="#191b30" stroke="#b9a2ff" stroke-opacity=".6"/>
+    <rect x="748" y="170" width="117" height="76" rx="14" fill="#191b30" stroke="#6fe4d2" stroke-opacity=".6"/>
+    <rect x="1016" y="78" width="128" height="76" rx="14" fill="#191b30" stroke="#6fe4d2" stroke-opacity=".6"/>
+    <rect x="1016" y="170" width="128" height="76" rx="14" fill="#191b30" stroke="#b9a2ff" stroke-opacity=".6"/>
+  </g>
+  <g fill="#dce0f0" font-family="monospace" font-size="15" text-anchor="middle">
+    <text x="807" y="122">MOBILE</text><text x="807" y="214">WEB</text>
+    <text x="1080" y="122">API</text><text x="1080" y="214">SYSTEMS</text>
+  </g>
+  <circle cx="940" cy="162" r="5" fill="#b9a2ff"/>
+  <circle cx="910" cy="162" r="5" fill="#6fe4d2"/>
+</svg>
