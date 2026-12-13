@@ -1,25 +1,26 @@
 ## Denis
 
-Building **[hi.](https://github.com/hi-ecosystem)** — a health industry ecosystem.
-
----
+Software developer focused on hospitality technology and business automation.
+I build backend services, web applications, desktop kiosks, and Android TV apps.
 
 ### Current work
 
-**[DoubleDo](https://github.com/hi-ecosystem/DoubleDo)** — habit competition app. Pick a habit, challenge a friend, hold each other accountable. React PWA, installable on iOS and Android.
-
-**[hi-dashboard](https://github.com/hi-ecosystem/hi-dashboard)** — central launcher for the hi. ecosystem with SSO and an overview dashboard.
-
----
+- **Hospitality platform** — a modular ecosystem connecting hotel applications, shared access management, and on-premise systems.
+- **Hotel integrations** — .NET APIs connecting applications with Oracle Hospitality Suite8 and Opera.
+- **Self-service kiosks** — hotel booking and check-in flows built with C# and Avalonia.
+- **Hotel TV** — an Android TV launcher and IPTV player built with Kotlin and Jetpack Compose.
+- **Computer vision** — license plate recognition and camera-based visitor analytics.
 
 ### Stack
 
-```
-Primary    React · JavaScript · Supabase · Vercel
-Other      Kotlin · Python · C#
-```
+- **Backend:** C# · .NET · ASP.NET Core · Node.js
+- **Web:** TypeScript · JavaScript · Vue · React
+- **Desktop & TV:** Avalonia · Kotlin · Jetpack Compose
+- **Data & ML:** Oracle · PostgreSQL · Python · ONNX Runtime
 
----
+### Personal projects
+
+[hi.](https://github.com/hi-ecosystem) — personal apps for habits, reading, and everyday routines, including DoubleDo and read.
 
 ### Contact
 
